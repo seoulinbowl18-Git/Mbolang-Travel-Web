@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+    <rect width="900" height="600" fill="#d9480f"/>
+    <circle cx="650" cy="330" r="70" fill="#ffd27a" opacity=".9"/>
+    
+    <path d="M310 560 V390 Q310 340 330 300 Q350 340 350 390 V560 Z" fill="#2b0d00"/><path d="M360 560 V340 Q360 290 380 250 Q400 290 400 340 V560 Z" fill="#2b0d00"/><path d="M410 560 V310 Q410 260 430 220 Q450 260 450 310 V560 Z" fill="#2b0d00"/><path d="M460 560 V320 Q460 270 480 230 Q500 270 500 320 V560 Z" fill="#2b0d00"/><path d="M510 560 V360 Q510 310 530 270 Q550 310 550 360 V560 Z" fill="#2b0d00"/><path d="M560 560 V410 Q560 360 580 320 Q600 360 600 410 V560 Z" fill="#2b0d00"/>
+    <rect x="300" y="470" width="310" height="90" fill="#2b0d00"/>
+    <path d="M430 560 V510 Q455 480 480 510 V560 Z" fill="#f7f3ee" opacity=".25"/>
+    <rect y="560" width="900" height="40" fill="#2b0d00"/>
+    <rect width="900" height="236" fill="#f7f3ee"/>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#141414" letter-spacing="1">
+      <text x="36" y="38">MBOLANG</text>
+      <text x="864" y="38" text-anchor="end">PAKET · CERITA · KONTAK</text>
+    </g>
+    <text x="34" y="214" font-family="Anton, Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="168" font-weight="700" fill="#141414" textLength="832" lengthAdjust="spacingAndGlyphs">SPANYOL</text>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f7f3ee" letter-spacing="1">
+      <text x="36" y="586">MBOLANG TOUR &amp; TRAVEL</text>
+      <text x="864" y="586" text-anchor="end">09</text>
+    </g></svg>

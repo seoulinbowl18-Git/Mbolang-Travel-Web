@@ -61,6 +61,30 @@ const landmarks = {
     <path d="M470 520 H610 L590 548 H492 Z" fill="${c}"/>
     <path d="M500 520 L520 430 L556 520 Z" fill="${PAPER}" opacity=".9"/>
     <path d="M556 520 L570 450 L596 520 Z" fill="${PAPER}" opacity=".75"/>`,
+  tr: (c) => `
+    <path d="M330 560 V470 Q330 380 450 360 Q570 380 570 470 V560 Z" fill="${c}"/>
+    <path d="M260 560 V500 Q260 450 310 440 Q360 450 360 500 V560 Z" fill="${c}" opacity=".85"/>
+    <path d="M540 560 V500 Q540 450 590 440 Q640 450 640 500 V560 Z" fill="${c}" opacity=".85"/>
+    <rect x="446" y="330" width="8" height="32" fill="${c}"/>
+    ${[200, 692].map((x) => `<rect x="${x}" y="300" width="16" height="260" fill="${c}"/><path d="M${x - 4} 300 L${x + 8} 240 L${x + 20} 300 Z" fill="${c}"/><rect x="${x - 6}" y="380" width="28" height="8" fill="${c}"/>`).join("")}`,
+  fr: (c) => `
+    <path d="M450 210 L462 300 L478 380 L520 470 L560 560 H504 Q450 470 396 560 H340 L380 470 L422 380 L438 300 Z" fill="${c}"/>
+    <rect x="404" y="372" width="92" height="12" fill="${c}"/>
+    <rect x="370" y="462" width="160" height="14" fill="${c}"/>
+    <rect x="447" y="186" width="6" height="26" fill="${c}"/>`,
+  es: (c) => `
+    ${[
+      [330, 300],
+      [380, 250],
+      [430, 220],
+      [480, 230],
+      [530, 270],
+      [580, 320],
+    ]
+      .map(([x, top]) => `<path d="M${x - 20} 560 V${top + 90} Q${x - 20} ${top + 40} ${x} ${top} Q${x + 20} ${top + 40} ${x + 20} ${top + 90} V560 Z" fill="${c}"/>`)
+      .join("")}
+    <rect x="300" y="470" width="310" height="90" fill="${c}"/>
+    <path d="M430 560 V510 Q455 480 480 510 V560 Z" fill="#f7f3ee" opacity=".25"/>`,
 }
 
 /* ---------- destination posters, editorial split ---------- */
@@ -71,6 +95,9 @@ const destinations = [
   { file: "korea-selatan", name: "Korea", mark: "kr", sky: "#1d3a8a", sun: "#f3a6b5", ink: "#0a1433" },
   { file: "thailand", name: "Thailand", mark: "th", sky: "#e8a317", sun: "#fff1c9", ink: "#3a1a00" },
   { file: "vietnam", name: "Vietnam", mark: "vn", sky: "#0e6b6b", sun: "#ffd27a", ink: "#032626" },
+  { file: "turki", name: "Turki", mark: "tr", sky: "#5b2a86", sun: "#ffb36b", ink: "#1e0a2e" },
+  { file: "prancis", name: "Paris", mark: "fr", sky: "#9cc3e6", sun: "#f3a6b5", ink: INK },
+  { file: "spanyol", name: "Spanyol", mark: "es", sky: "#d9480f", sun: "#ffd27a", ink: "#2b0d00" },
 ]
 
 destinations.forEach((d, i) => {
