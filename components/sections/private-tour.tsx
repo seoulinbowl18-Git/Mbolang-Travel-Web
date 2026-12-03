@@ -1,7 +1,7 @@
 "use client"
 
 import * as React from "react"
-import { Briefcase, Check, Heart, Send, Users, UsersRound, type LucideIcon } from "lucide-react"
+import { Briefcase, Check, Heart, Send, UserRound, Users, UsersRound, type LucideIcon } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { SectionHeading } from "@/components/sections/section-heading"
@@ -78,8 +78,8 @@ export function PrivateTourSection() {
         </ul>
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {privateTours.map((t, i) => (
-            <PrivateCard key={t.id} tour={t} n={i + 1} onPlan={() => focusPlanner({ type: t.id })} />
+          {privateTours.map((t) => (
+            <PrivateCard key={t.id} tour={t} onPlan={() => focusPlanner({ type: t.id })} />
           ))}
         </div>
 
@@ -91,44 +91,49 @@ export function PrivateTourSection() {
   )
 }
 
-const toneClass: Record<PrivateTourType["tone"], { head: string; body: string; btn: "primary" | "paper" | "ink" }> = {
-  paper: { head: "bg-paper text-ink", body: "bg-white text-ink", btn: "primary" },
-  brand: { head: "bg-brand text-paper", body: "bg-white text-ink", btn: "primary" },
-  ink: { head: "bg-ink text-paper", body: "bg-ink text-paper", btn: "paper" },
+const toneClass: Record<PrivateTourType["tone"], { card: string; muted: string; pip: string; btn: "primary" | "paper" }> = {
+  paper: { card: "bg-paper text-ink", muted: "text-ink/60", pip: "text-ink", btn: "primary" },
+  brand: { card: "bg-brand text-paper", muted: "text-paper/75", pip: "text-paper", btn: "paper" },
+  ink: { card: "bg-ink text-paper", muted: "text-paper/65", pip: "text-brand", btn: "paper" },
 }
 
-function PrivateCard({ tour, n, onPlan }: { tour: PrivateTourType; n: number; onPlan: () => void }) {
+function PrivateCard({ tour, onPlan }: { tour: PrivateTourType; onPlan: () => void }) {
   const Icon = icons[tour.id] ?? Users
   const tone = toneClass[tour.tone]
   return (
-    <article className="flex flex-col border-2 border-ink">
-      <div className={cn("relative border-b-2 border-ink p-5", tone.head)}>
-        <div className="flex items-start justify-between">
-          <Icon className="size-8" strokeWidth={2.2} />
-          <span className="text-xs font-bold uppercase tracking-widest opacity-70">P/{String(n).padStart(2, "0")}</span>
+    <article className={cn("flex flex-col border-2 border-ink", tone.card)}>
+      {/* group size is what sets these apart, so it leads */}
+      <div className="border-b-2 border-current/20 p-5">
+        <div className="flex items-center justify-between gap-3">
+          <h3 className="flex items-center gap-2 text-base font-bold leading-tight">
+            <Icon className="size-5 shrink-0" strokeWidth={2.4} /> {tour.title}
+          </h3>
         </div>
-        <h3 className="mt-6 font-display text-4xl uppercase leading-[0.92]">{tour.title}</h3>
-        <p className="mt-2 text-sm font-semibold opacity-80">{tour.forWho}</p>
+        <p className="mt-6 flex items-baseline gap-2">
+          <span className="whitespace-nowrap font-display text-6xl leading-[0.85] xl:text-7xl">{tour.groupSize}</span>
+          <span className={cn("text-sm font-semibold", tone.muted)}>orang</span>
+        </p>
+        <div className={cn("mt-4 flex flex-wrap", tone.pip)} aria-hidden="true">
+          {Array.from({ length: tour.pips }, (_, i) => (
+            <UserRound key={i} className="size-3.5" strokeWidth={2.8} />
+          ))}
+        </div>
       </div>
 
-      <div className={cn("flex flex-1 flex-col p-5", tone.body)}>
-        <p className="inline-flex items-center gap-2 self-start border-2 border-current px-2 py-1 text-[11px] font-bold uppercase tracking-wide">
-          <Users className="size-3.5" /> {tour.groupSize}
-        </p>
-        <p className="mt-4 text-sm font-medium leading-relaxed opacity-80">{tour.description}</p>
-        <ul className="mt-4 space-y-1.5 text-sm font-medium">
+      <div className="flex flex-1 flex-col p-5">
+        <p className="font-semibold leading-snug">{tour.forWho}</p>
+        <p className={cn("mt-2 text-sm leading-relaxed", tone.muted)}>{tour.description}</p>
+        <ul className="mt-5 grid gap-1.5 text-sm font-medium">
           {tour.includes.map((x) => (
-            <li key={x} className="flex gap-2">
-              <Check className="mt-0.5 size-4 shrink-0 text-brand" /> {x}
+            <li key={x} className="flex gap-2.5">
+              <Check className={cn("mt-0.5 size-4 shrink-0", tour.tone === "paper" ? "text-brand" : "")} /> {x}
             </li>
           ))}
         </ul>
-
         <div className="mt-auto pt-6">
-          <p className="border-t-2 border-current pt-3 text-[11px] font-bold uppercase tracking-wide opacity-60">Harga</p>
-          <p className="font-display text-2xl uppercase leading-tight">Custom sesuai rencana</p>
-          <Button onClick={onPlan} variant={tone.btn} className="mt-4 w-full">
-            Rencanakan trip ini
+          <p className={cn("mb-3 text-sm", tone.muted)}>Harga disusun sesuai rencanamu.</p>
+          <Button onClick={onPlan} variant={tone.btn} className="w-full normal-case tracking-normal">
+            Rencanakan trip {tour.title.split(" ")[0].toLowerCase()}
           </Button>
         </div>
       </div>

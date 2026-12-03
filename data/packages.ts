@@ -19,6 +19,8 @@ export type TourPackage = {
   id: string
   country: Country["slug"]
   title: string
+  /** Main stops, in order. Shown as the route line on the card. */
+  route: string[]
   days: number
   nights: number
   /** Estimated price per person in rupiah, or null for "hubungi kami". */
@@ -103,6 +105,7 @@ export const packages: TourPackage[] = [
     id: "sg-my-5h4m",
     country: "singapura",
     title: "Singapura + Kuala Lumpur",
+    route: ["Singapura", "Johor", "Kuala Lumpur"],
     days: 5,
     nights: 4,
     priceFrom: 6_900_000,
@@ -117,6 +120,7 @@ export const packages: TourPackage[] = [
     id: "sg-3h2m",
     country: "singapura",
     title: "Singapura Hemat",
+    route: ["Marina Bay", "Sentosa", "Chinatown"],
     days: 3,
     nights: 2,
     priceFrom: 3_900_000,
@@ -130,6 +134,7 @@ export const packages: TourPackage[] = [
     id: "my-4h3m",
     country: "malaysia",
     title: "Kuala Lumpur – Genting – Melaka",
+    route: ["Kuala Lumpur", "Genting", "Melaka"],
     days: 4,
     nights: 3,
     priceFrom: 4_500_000,
@@ -143,6 +148,7 @@ export const packages: TourPackage[] = [
     id: "jp-7h6m",
     country: "jepang",
     title: "Golden Route Tokyo – Fuji – Kyoto – Osaka",
+    route: ["Tokyo", "Fuji", "Kyoto", "Osaka"],
     days: 7,
     nights: 6,
     priceFrom: 18_500_000,
@@ -157,6 +163,7 @@ export const packages: TourPackage[] = [
     id: "kr-6h5m",
     country: "korea-selatan",
     title: "Seoul – Nami – Everland",
+    route: ["Seoul", "Nami", "Everland"],
     days: 6,
     nights: 5,
     priceFrom: 14_900_000,
@@ -170,6 +177,7 @@ export const packages: TourPackage[] = [
     id: "th-4h3m",
     country: "thailand",
     title: "Bangkok – Pattaya",
+    route: ["Bangkok", "Pattaya"],
     days: 4,
     nights: 3,
     priceFrom: 4_900_000,
@@ -183,6 +191,7 @@ export const packages: TourPackage[] = [
     id: "vn-5h4m",
     country: "vietnam",
     title: "Hanoi – Ha Long Bay",
+    route: ["Hanoi", "Ha Long", "Ninh Binh"],
     days: 5,
     nights: 4,
     priceFrom: 7_500_000,
@@ -196,6 +205,7 @@ export const packages: TourPackage[] = [
     id: "tr-9h7m",
     country: "turki",
     title: "Istanbul – Cappadocia – Pamukkale",
+    route: ["Istanbul", "Cappadocia", "Pamukkale", "Efesus"],
     days: 9,
     nights: 7,
     priceFrom: 14_900_000,
@@ -220,6 +230,7 @@ export const packages: TourPackage[] = [
     id: "eu-paris-spanyol-10h8m",
     country: "prancis",
     title: "Eropa: Paris – Barcelona – Madrid",
+    route: ["Paris", "Barcelona", "Madrid"],
     days: 10,
     nights: 8,
     priceFrom: 32_900_000,
@@ -245,6 +256,7 @@ export const packages: TourPackage[] = [
     id: "fr-paris-6h4m",
     country: "prancis",
     title: "Paris Romantis",
+    route: ["Paris", "Versailles"],
     days: 6,
     nights: 4,
     priceFrom: 21_500_000,
@@ -258,6 +270,7 @@ export const packages: TourPackage[] = [
     id: "es-7h5m",
     country: "spanyol",
     title: "Spanyol: Barcelona – Madrid – Toledo",
+    route: ["Barcelona", "Madrid", "Toledo"],
     days: 7,
     nights: 5,
     priceFrom: 24_500_000,
