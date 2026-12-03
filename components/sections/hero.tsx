@@ -9,11 +9,21 @@ import { trips } from "@/data/trips"
 import { nav } from "@/lib/site"
 import { waLink, waMessages } from "@/lib/whatsapp"
 
-// First six land in the closing grid (one per country); the rest ride the ribbon.
+// The first six land in the closing grid; edit this list to change which
+// countries are featured there. The others ride the ribbon with trip photos.
+const GRID = ["singapura", "jepang", "korea-selatan", "turki", "prancis", "spanyol"]
+// Grid caption when it should differ from the country name.
+const GRID_TITLE: Record<string, string> = { prancis: "Paris" }
+
+const featured = GRID.map((slug) => countries.find((c) => c.slug === slug)).filter((c) => c !== undefined)
+const others = countries.filter((c) => !GRID.includes(c.slug))
+const photos = trips[0].gallery.filter((g) => g.shape === "landscape")
+
 const projects: HelixProject[] = [
-  ...countries.slice(0, 6).map((c) => ({ src: c.image, title: c.name })),
-  ...trips[0].gallery.filter((g) => g.shape === "landscape").slice(0, 6).map((g) => ({ src: g.src, title: g.caption })),
-]
+  ...featured.map((c) => ({ src: c.image, title: GRID_TITLE[c.slug] ?? c.name })),
+  ...others.map((c) => ({ src: c.image, title: c.name })),
+  ...photos.map((g) => ({ src: g.src, title: g.caption })),
+].slice(0, 12)
 
 export function Hero() {
   return (
