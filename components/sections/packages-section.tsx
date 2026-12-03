@@ -5,6 +5,7 @@ import { CalendarDays, Check, FileCheck2, MessageCircle } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { SectionHeading } from "@/components/sections/section-heading"
+import { openPrivatePlanner } from "@/components/sections/private-tour"
 import { countries, formatRupiah, packages, packagesByCountry, type Country, type TourPackage } from "@/data/packages"
 import { waLink, waMessages } from "@/lib/whatsapp"
 import { cn } from "@/lib/utils"
@@ -194,8 +195,16 @@ function CustomCard({ country, wide }: { country: Country; wide?: boolean }) {
           Rombongan keluarga, kantor, atau komunitas — kami susun itinerary, hotel, dan dokumen sesuai kebutuhan dan budget.
         </p>
       </div>
-      <Button href={waLink(waMessages.custom + ` Tujuan: ${country.name}.`)} variant="paper" className="w-full">
-        Rancang trip saya
+      <Button
+        href="#private-tour"
+        onClick={(e) => {
+          e.preventDefault()
+          openPrivatePlanner({ destination: country.name })
+        }}
+        variant="paper"
+        className="w-full"
+      >
+        Rancang private tour
       </Button>
     </article>
   )

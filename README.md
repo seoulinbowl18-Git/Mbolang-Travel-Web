@@ -23,6 +23,7 @@ components/
     hero.tsx              # konfigurasi hero untuk Mbolang
     site-header.tsx       # header sticky setelah hero
     packages-section.tsx  # paket per negara + filter
+    private-tour.tsx      # layanan Private Tour + perencana yang membuka WhatsApp
     trip-story.tsx        # cerita trip, testimoni, galeri + lightbox
     how-to-book.tsx       # 4 langkah pemesanan
     contact-footer.tsx    # kontak & footer
@@ -30,6 +31,7 @@ components/
 data/
   packages.ts             # ← EDIT: negara & paket
   trips.ts                # ← EDIT: cerita trip & galeri
+  private-tours.ts        # ← EDIT: jenis private tour, keunggulan, pilihan budget
 lib/
   site.ts                 # ← EDIT: nomor WA, IG, email, alamat, jam layanan
   whatsapp.ts             # template pesan WA otomatis

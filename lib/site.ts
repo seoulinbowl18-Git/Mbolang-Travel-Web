@@ -18,6 +18,7 @@ export const site = {
 
 export const nav = [
   { label: "Paket Negara", href: "#paket" },
+  { label: "Private Tour", href: "#private-tour" },
   { label: "Cerita Trip", href: "#cerita" },
   { label: "Cara Pesan", href: "#cara-pesan" },
   { label: "Kontak", href: "#kontak" },

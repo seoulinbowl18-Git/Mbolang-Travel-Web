@@ -1,6 +1,7 @@
 import { Hero } from "@/components/sections/hero"
 import { SiteHeader } from "@/components/sections/site-header"
 import { PackagesSection } from "@/components/sections/packages-section"
+import { PrivateTourSection } from "@/components/sections/private-tour"
 import { TripStorySection } from "@/components/sections/trip-story"
 import { HowToBook } from "@/components/sections/how-to-book"
 import { ContactFooter } from "@/components/sections/contact-footer"
@@ -14,6 +15,7 @@ export default function Home() {
       <Hero />
       <div id="konten">
         <PackagesSection />
+        <PrivateTourSection />
         <TripStorySection />
         <HowToBook />
       </div>

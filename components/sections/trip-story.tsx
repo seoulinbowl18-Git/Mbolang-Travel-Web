@@ -15,7 +15,7 @@ export function TripStorySection() {
     <section id="cerita" className="border-b-2 border-ink bg-ink py-20 text-paper md:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHeading
-          index="02"
+          index="03"
           label="Cerita & galeri trip"
           tone="paper"
           title={

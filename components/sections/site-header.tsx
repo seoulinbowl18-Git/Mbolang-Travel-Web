@@ -41,7 +41,7 @@ export function SiteHeader() {
         <a href="#" className="font-display text-2xl uppercase tracking-tight" tabIndex={shown ? 0 : -1}>
           {site.name}
         </a>
-        <nav className="hidden items-center gap-2 text-sm font-bold uppercase md:flex" aria-label="Navigasi utama">
+        <nav className="hidden items-center gap-2 text-sm font-bold uppercase lg:flex" aria-label="Navigasi utama">
           {nav.map((n, i) => (
             <React.Fragment key={n.href}>
               {i > 0 && <span className="text-ink/40">/</span>}
@@ -57,7 +57,7 @@ export function SiteHeader() {
           </Button>
           <button
             type="button"
-            className="grid size-10 place-items-center border-2 border-ink md:hidden"
+            className="grid size-10 place-items-center border-2 border-ink lg:hidden"
             onClick={() => setOpen((o) => !o)}
             aria-expanded={open}
             aria-label={open ? "Tutup menu" : "Buka menu"}
@@ -68,7 +68,7 @@ export function SiteHeader() {
         </div>
       </div>
       {open && (
-        <nav className="border-t-2 border-ink bg-paper md:hidden" aria-label="Navigasi seluler">
+        <nav className="border-t-2 border-ink bg-paper lg:hidden" aria-label="Navigasi seluler">
           {nav.map((n) => (
             <a
               key={n.href}

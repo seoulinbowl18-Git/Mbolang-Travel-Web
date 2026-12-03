@@ -28,7 +28,7 @@ export function HowToBook() {
     <section id="cara-pesan" className="border-b-2 border-ink bg-brand py-20 text-paper md:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHeading
-          index="03"
+          index="04"
           label="Cara pesan"
           title={
             <>

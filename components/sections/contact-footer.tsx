@@ -19,7 +19,7 @@ export function ContactFooter() {
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <p className="mb-4 flex items-center gap-3 text-xs font-bold uppercase tracking-widest">
-              <span className="bg-ink px-2 py-1 text-paper">04</span>Kontak
+              <span className="bg-ink px-2 py-1 text-paper">05</span>Kontak
             </p>
             <h2 className="font-display text-[clamp(3rem,9vw,7.5rem)] uppercase leading-[0.9] tracking-tight">
               Sudah kebayang
