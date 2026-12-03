@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mbolang — Website Tour & Travel
 
-## Getting Started
-
-First, run the development server:
+Next.js (App Router) + TypeScript + Tailwind CSS v4 + shadcn project structure.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Struktur
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+app/
+  layout.tsx              # metadata SEO + font Anton & Inter Tight
+  page.tsx                # urutan section halaman
+  globals.css             # token warna & font (brand, ink, paper, wa)
+components/
+  ui/                     # komponen dasar ala shadcn (dipakai ulang di mana-mana)
+    helix-ribbon-hero.tsx # hero helix ribbon (dari 21st.dev)
+    button.tsx            # Button dengan varian (primary, ink, paper, outline, whatsapp)
+  sections/               # section khusus Mbolang
+    hero.tsx              # konfigurasi hero untuk Mbolang
+    site-header.tsx       # header sticky setelah hero
+    packages-section.tsx  # paket per negara + filter
+    trip-story.tsx        # cerita trip, testimoni, galeri + lightbox
+    how-to-book.tsx       # 4 langkah pemesanan
+    contact-footer.tsx    # kontak & footer
+    floating-whatsapp.tsx # tombol WA melayang dengan pilihan topik
+data/
+  packages.ts             # ← EDIT: negara & paket
+  trips.ts                # ← EDIT: cerita trip & galeri
+lib/
+  site.ts                 # ← EDIT: nomor WA, IG, email, alamat, jam layanan
+  whatsapp.ts             # template pesan WA otomatis
+  utils.ts                # cn() (shadcn)
+scripts/generate-placeholders.mjs  # membuat gambar placeholder SVG
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Kenapa `components/ui`?
 
-## Learn More
+`components.json` mengarahkan alias shadcn `ui` ke `@/components/ui`. Semua komponen yang
+ditambah lewat `npx shadcn add ...` (dan komponen dari 21st.dev seperti `helix-ribbon-hero`)
+mengimpor satu sama lain lewat path ini, jadi foldernya harus ada agar copy-paste dan CLI
+langsung jalan tanpa mengubah import. Komponen bisnis (section Mbolang) dipisah ke
+`components/sections` supaya komponen dasar tetap generik dan bisa dipakai ulang.
 
-To learn more about Next.js, take a look at the following resources:
+## Yang wajib diganti sebelum publish
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **`lib/site.ts`** — nomor WhatsApp asli (format `62…`), Instagram, email, alamat.
+2. **`data/trips.ts`** — semua isi cerita trip, angka peserta, dan kutipan masih CONTOH.
+   Ganti dengan data dan testimoni asli (dengan izin peserta).
+3. **Foto** — taruh foto asli di `public/images/...` (rasio 3:2 untuk kartu/hero,
+   4:5 atau 1:1 boleh di galeri) lalu perbarui path di `data/`. Gambar `.svg` sekarang
+   hanya placeholder.
+4. **`data/packages.ts`** — harga, itinerary, dan catatan visa; cek ulang aturan visa terbaru.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Menambah negara / paket
 
-## Deploy on Vercel
+- Negara baru: tambah objek di `countries` (`data/packages.ts`).
+- Paket baru: tambah objek di `packages` dengan `country` = slug negara.
+  Filter, nomor kartu, dan pesan WA otomatis langsung menyesuaikan.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Catatan teknis
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Hero memakai `screens={4}` (tinggi scroll 5× layar). Kurangi untuk scroll yang lebih singkat.
+- `prefers-reduced-motion` dihormati: hero berganti ke animasi fade sederhana.
+- Perubahan pada `helix-ribbon-hero.tsx` dibanding aslinya: perbaikan `.join("\n")`
+  (string di versi tempel terpotong baris dan tidak bisa dikompilasi), prop opsional `actions`
+  untuk tombol CTA di bawah bio, dan inisialisasi `reduced` tanpa setState di effect.

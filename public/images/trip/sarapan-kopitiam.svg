@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 750" width="750" height="750" preserveAspectRatio="xMidYMid slice">
+    <rect width="750" height="750" fill="#ece4d8"/>
+    <ellipse cx="375" cy="450" rx="315" ry="165" fill="#141414"/>
+      <ellipse cx="210" cy="450" rx="67.5" ry="45" fill="#f2140c"/><ellipse cx="210" cy="441" rx="45" ry="26.250000000000004" fill="#f7f3ee" opacity=".85"/><ellipse cx="375" cy="420" rx="67.5" ry="45" fill="#f2140c"/><ellipse cx="375" cy="411" rx="45" ry="26.250000000000004" fill="#f7f3ee" opacity=".85"/><ellipse cx="540" cy="450" rx="67.5" ry="45" fill="#f2140c"/><ellipse cx="540" cy="441" rx="45" ry="26.250000000000004" fill="#f7f3ee" opacity=".85"/>
+      <rect x="600" y="225" width="9" height="180" fill="#f2140c" transform="rotate(14 600 225)"/>
+      <rect x="622.5" y="225" width="9" height="180" fill="#f2140c" transform="rotate(14 622.5 225)"/>
+    <rect x="30" y="33.75" width="390" height="52" fill="#f7f3ee"/>
+    <text x="48.2" y="69.63" font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#141414" letter-spacing="1">FOTO PLACEHOLDER</text>
+    <text x="30" y="148.15" font-family="Anton, Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="52" fill="#141414">SARAPAN KOPITIAM</text></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+    <rect width="900" height="600" fill="#f2140c"/>
+    <circle cx="650" cy="330" r="70" fill="#ffb36b" opacity=".9"/>
+    
+    <rect x="315" y="330" width="64" height="230" fill="#141414"/>
+    <rect x="418" y="330" width="64" height="230" fill="#141414"/>
+    <rect x="521" y="330" width="64" height="230" fill="#141414"/>
+    <path d="M280 312 H640 Q660 312 668 324 L676 332 H280 Z" fill="#141414"/>
+    <path d="M150 560 Q170 500 230 496 L240 560 Z" fill="#141414" opacity=".7"/>
+    <rect y="560" width="900" height="40" fill="#141414"/>
+    <rect width="900" height="236" fill="#f7f3ee"/>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#141414" letter-spacing="1">
+      <text x="36" y="38">MBOLANG</text>
+      <text x="864" y="38" text-anchor="end">PAKET · CERITA · KONTAK</text>
+    </g>
+    <text x="34" y="214" font-family="Anton, Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="168" font-weight="700" fill="#141414" textLength="832" lengthAdjust="spacingAndGlyphs">SINGAPURA</text>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f7f3ee" letter-spacing="1">
+      <text x="36" y="586">MBOLANG TOUR &amp; TRAVEL</text>
+      <text x="864" y="586" text-anchor="end">01</text>
+    </g></svg>

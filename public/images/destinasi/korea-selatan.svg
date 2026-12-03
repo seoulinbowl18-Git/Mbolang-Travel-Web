@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+    <rect width="900" height="600" fill="#1d3a8a"/>
+    <circle cx="650" cy="330" r="70" fill="#f3a6b5" opacity=".9"/>
+    
+    <path d="M200 420 Q450 360 700 420 L668 446 Q450 398 232 446 Z" fill="#0a1433"/>
+    <path d="M290 360 Q450 320 610 360 L590 380 Q450 348 310 380 Z" fill="#0a1433"/>
+    <rect x="320" y="380" width="260" height="40" fill="#0a1433" opacity=".8"/>
+    <rect x="260" y="446" width="380" height="16" fill="#0a1433"/>
+    <rect x="280" y="462" width="18" height="98" fill="#0a1433"/><rect x="360" y="462" width="18" height="98" fill="#0a1433"/><rect x="440" y="462" width="18" height="98" fill="#0a1433"/><rect x="520" y="462" width="18" height="98" fill="#0a1433"/><rect x="600" y="462" width="18" height="98" fill="#0a1433"/>
+    <rect y="560" width="900" height="40" fill="#0a1433"/>
+    <rect width="900" height="236" fill="#f7f3ee"/>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#141414" letter-spacing="1">
+      <text x="36" y="38">MBOLANG</text>
+      <text x="864" y="38" text-anchor="end">PAKET · CERITA · KONTAK</text>
+    </g>
+    <text x="34" y="214" font-family="Anton, Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="168" font-weight="700" fill="#141414" textLength="832" lengthAdjust="spacingAndGlyphs">KOREA</text>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f7f3ee" letter-spacing="1">
+      <text x="36" y="586">MBOLANG TOUR &amp; TRAVEL</text>
+      <text x="864" y="586" text-anchor="end">04</text>
+    </g></svg>

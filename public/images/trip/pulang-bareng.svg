@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+    <rect width="900" height="600" fill="#f2140c"/>
+    <circle cx="225" cy="210" r="78" fill="#ffd27a"/>
+     <g transform="translate(495.00000000000006 252) rotate(-14) scale(1)">
+       <path d="M-230 0 Q-230 -26 -190 -26 L180 -26 Q240 -20 250 0 Q240 20 180 26 L-190 26 Q-230 26 -230 0 Z" fill="#141414"/>
+       <path d="M-40 -20 L60 -170 L100 -170 L50 -20 Z" fill="#141414"/><path d="M-40 20 L60 170 L100 170 L50 20 Z" fill="#141414"/>
+       <path d="M-200 -20 L-170 -100 L-140 -100 L-150 -20 Z" fill="#141414"/>
+     </g>
+     <rect y="516" width="900" height="84.00000000000001" fill="#141414"/>
+    <rect x="36" y="27" width="300" height="40" fill="#f7f3ee"/>
+    <text x="50" y="54.599999999999994" font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#141414" letter-spacing="1">FOTO PLACEHOLDER</text>
+    <text x="36" y="115" font-family="Anton, Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="40" fill="#f7f3ee">HARI 5 · PULANG BARENG</text></svg>

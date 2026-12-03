@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+    <rect width="900" height="600" fill="#0e6b6b"/>
+    <circle cx="650" cy="330" r="70" fill="#ffd27a" opacity=".9"/>
+    
+    <path d="M90 560 Q110 380 190 360 Q260 380 270 560 Z" fill="#032626" opacity=".75"/>
+    <path d="M240 560 Q250 300 340 280 Q430 300 440 560 Z" fill="#032626"/>
+    <path d="M600 560 Q610 340 690 320 Q770 340 790 560 Z" fill="#032626" opacity=".85"/>
+    <path d="M470 520 H610 L590 548 H492 Z" fill="#032626"/>
+    <path d="M500 520 L520 430 L556 520 Z" fill="#f7f3ee" opacity=".9"/>
+    <path d="M556 520 L570 450 L596 520 Z" fill="#f7f3ee" opacity=".75"/>
+    <rect y="560" width="900" height="40" fill="#032626"/>
+    <rect width="900" height="236" fill="#f7f3ee"/>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#141414" letter-spacing="1">
+      <text x="36" y="38">MBOLANG</text>
+      <text x="864" y="38" text-anchor="end">PAKET · CERITA · KONTAK</text>
+    </g>
+    <text x="34" y="214" font-family="Anton, Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="168" font-weight="700" fill="#141414" textLength="832" lengthAdjust="spacingAndGlyphs">VIETNAM</text>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f7f3ee" letter-spacing="1">
+      <text x="36" y="586">MBOLANG TOUR &amp; TRAVEL</text>
+      <text x="864" y="586" text-anchor="end">06</text>
+    </g></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+    <rect width="900" height="600" fill="#3a1a00"/>
+    <ellipse cx="450" cy="360" rx="378" ry="132" fill="#1c0d00"/>
+      <ellipse cx="252" cy="360" rx="81" ry="36" fill="#e8a317"/><ellipse cx="252" cy="352.8" rx="54" ry="21.000000000000004" fill="#f7f3ee" opacity=".85"/><ellipse cx="450" cy="336" rx="81" ry="36" fill="#e8a317"/><ellipse cx="450" cy="328.8" rx="54" ry="21.000000000000004" fill="#f7f3ee" opacity=".85"/><ellipse cx="648" cy="360" rx="81" ry="36" fill="#e8a317"/><ellipse cx="648" cy="352.8" rx="54" ry="21.000000000000004" fill="#f7f3ee" opacity=".85"/>
+      <rect x="720" y="180" width="10.8" height="144" fill="#e8a317" transform="rotate(14 720 180)"/>
+      <rect x="747" y="180" width="10.8" height="144" fill="#e8a317" transform="rotate(14 747 180)"/>
+    <rect x="36" y="27" width="300" height="40" fill="#f7f3ee"/>
+    <text x="50" y="54.599999999999994" font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#141414" letter-spacing="1">FOTO PLACEHOLDER</text>
+    <text x="36" y="115" font-family="Anton, Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="40" fill="#f7f3ee">MAKAN MALAM · JALAN ALOR</text></svg>

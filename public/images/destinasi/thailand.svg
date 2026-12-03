@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+    <rect width="900" height="600" fill="#e8a317"/>
+    <circle cx="650" cy="330" r="70" fill="#fff1c9" opacity=".9"/>
+    
+    <rect x="340" y="532" width="220" height="28" fill="#3a1a00"/>
+    <rect x="370" y="508" width="160" height="24" fill="#3a1a00"/>
+    <path d="M392 508 L392 460 Q392 398 450 380 Q508 398 508 460 L508 508 Z" fill="#3a1a00"/>
+    <path d="M436 384 L450 220 L464 384 Z" fill="#3a1a00"/>
+    <path d="M180 560 L180 470 Q180 440 205 430 Q230 440 230 470 L230 560 Z" fill="#3a1a00" opacity=".7"/>
+    <path d="M670 560 L670 470 Q670 440 695 430 Q720 440 720 470 L720 560 Z" fill="#3a1a00" opacity=".7"/>
+    <rect y="560" width="900" height="40" fill="#3a1a00"/>
+    <rect width="900" height="236" fill="#f7f3ee"/>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#141414" letter-spacing="1">
+      <text x="36" y="38">MBOLANG</text>
+      <text x="864" y="38" text-anchor="end">PAKET · CERITA · KONTAK</text>
+    </g>
+    <text x="34" y="214" font-family="Anton, Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="168" font-weight="700" fill="#141414" textLength="832" lengthAdjust="spacingAndGlyphs">THAILAND</text>
+    <g font-family="'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f7f3ee" letter-spacing="1">
+      <text x="36" y="586">MBOLANG TOUR &amp; TRAVEL</text>
+      <text x="864" y="586" text-anchor="end">05</text>
+    </g></svg>
